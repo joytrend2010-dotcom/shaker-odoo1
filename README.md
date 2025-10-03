@@ -1,0 +1,1 @@
+# shaker-odoo1
